@@ -9,7 +9,7 @@
 //     challenge / submit / abandon stay explicit-only through agents/openai.yaml
 //     (`allow_implicit_invocation: false`), which is how Codex expresses it.
 //   - only the Codex manifest and what it references.
-//   - the CLI pinned to an exact version (`npx @kodwai/cli@1.10.0`, no -y): the
+//   - the CLI pinned to an exact version (`npx @kodwai/cli@1.11.0`, no -y): the
 //     directory treats `@latest` as code from a mutable source. Rebuild and
 //     re-upload after each CLI release (KODWAI_CLI_VERSION overrides the lookup).
 //
